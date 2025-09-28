@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bejamas Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div>
+      <!-- Header -->
+      <header class="header">
+        <h1 class="logo">BEJAMAS_</h1>
+        <div class="cart" id="cart">
+          <img src="/assets/images/Cart image 3.1.svg" alt="Cart" id="cartIcon" />
+          <span class="cart-count" id="cartCount">0</span>
+
+          <!-- Dropdown (hidden by default) -->
+          <div class="cart-dropdown" id="cartDropdown">
+            <h3>Your Cart</h3>
+            <ul id="cartItems"></ul>
+            <button id="checkoutBtn">Checkout</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Product Details -->
+      <section class="header-name">
+        <h2 class="header-title">Samurai King Resting</h2>
+        <button class="btn add-cart header-cart-overlay" data-name="Samurai King Resting" data-price="29.99">
+          ADD TO CART
+        </button>
+      </section>
+
+      <div class="Dog-Resting">
+        <img src="./assets/images/Dog Resting.png" alt="Dog Resting" />
+      </div>
+      
+
+      <section class="product-description">
+        <div class="product-info">
+          <h4>About the Samurai King Resting</h4>
+          <h3>Pets</h3>
+          <p>
+            So how did the classical Latin become so incoherent? According to
+            McClintock, a 15th century typesetter likely scrammed part of
+            cicero's De Finibus in order to provide placeholder text to mockup
+            various fonts for a type specimen book. So how did the classical
+            Latin become so incoherent? According to McClintock, a 15th century
+            typesetter likely scrammed part of cicero's De Finibus in order to
+            provide placeholder text to mockup various fonts for a type specimen
+            book.
+            <br /><br />
+            text to mockup various fonts for a type specimen book. So how did
+            the classical Latin become so incoherent? According to McClintock.
+          </p>
+        </div>
+
+        <div class="additional-info">
+          <h4>People also buy</h4>
+          <br />
+          <div class="images">
+            <img src="./assets/images/Yellow image 10.png" alt="" />
+            <img src="./assets/images/window image 10.1.png" alt="" />
+            <img src="./assets/images/Egg image10.2.png" alt="" />
+          </div>
+          <br />
+          <h4>Details</h4>
+          <h5>Size 1020 x 1020 pixel</h5>
+          <h5>Size 15 mb</h5>
+        </div>
+      </section>
+
+      <section class="main-content">
+        <!-- Sidebar Filter -->
+        <aside class="sidebar">
+          <div class="breadcrumb">Photography / Premium Photos</div>
+
+          <div>
+            <h3 class="filter-title">Category</h3>
+            <ul class="filter-options">
+              <li class="filter-option">
+                <input type="checkbox" id="People" />
+                <label for="People"> People</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="Premium" />
+                <label for="Premium"> Premium</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="Pets" checked />
+                <label for="Pets"> Pets</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="Food" checked />
+                <label for="Food"> Food</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="Landmarks" checked />
+                <label for="Landmarks"> Landmarks</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="Cities" />
+                <label for="Cities"> Cities</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="Nature" />
+                <label for="Nature"> Nature</label>
+              </li>
+            </ul>
+          </div>
+
+          <div class="filter-section">
+            <h3 class="filter-title">Price Range</h3>
+            <ul class="filter-options">
+              <li class="filter-option">
+                <input type="checkbox" id="price1" />
+                <label for="price1"> Lower than $20</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="price2" />
+                <label for="price2"> $20 - $100</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="price3" />
+                <label for="price3"> $100 - $200</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="price4" />
+                <label for="price4"> More than $200</label>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+        <div class="products-section">
+          <div class="sort-section">
+            <button class="filter-toggle-btn" id="filterToggle">
+              <img
+                src="./assets/images/Dropdown arrow image16.png"
+                alt="Filter Icon"
+                class="filter-icon"
+              />
+              Filter
+            </button>
+
+            <div class="sort-by">
+              <img
+                src="./assets/images/Arrow image.png"
+                alt="Sort Icon"
+                class="sort-icon"
+              />
+              <span>Sort By</span>
+            </div>
+
+            <select class="sort-dropdown">
+              <option>Price</option>
+              <option>Name</option>
+              <option>Popularity</option>
+            </select>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="products-grid">
+            <div class="product-card">
+              <div class="product-image">
+                <img src="./assets/images/Red Bench 2 (1).png" alt="Red Bench" />
+                <div class="best-seller-badge">Best Seller</div>
+                <div
+                  class="add-to-cart-overlay"
+                  data-name="Red Bench"
+                  data-price="3.89"
+                  data-category="People"
+                >
+                  ADD TO CART
+                </div>
+              </div>
+              <div class="product-details">
+                <div class="product-category-tag">People</div>
+                <div class="product-name">Red Bench</div>
+                <div class="product-price">$3.89</div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/images/Egg image 2.1 (1).png"
+                  alt="Egg Ballon"
+                  class="Egg-Ballon-image"
+                />
+                <div
+                  class="add-to-cart-overlay"
+                  data-name="Egg Balloon"
+                  data-price="93.89"
+                  data-category="Food"
+                >
+                  ADD TO CART
+                </div>
+              </div>
+              <div class="product-details">
+                <div class="product-category-tag">Food</div>
+                <div class="product-name">Egg Balloon</div>
+                <div class="product-price">$93.89</div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/images/Egg image 2.1 (1).png"
+                  alt="Egg Ballon"
+                  class="Egg-Ballon-image"
+                />
+                <div
+                  class="add-to-cart-overlay"
+                  data-name="Egg Balloon"
+                  data-price="93.89"
+                  data-category="Food"
+                >
+                  ADD TO CART
+                </div>
+              </div>
+              <div class="product-details">
+                <div class="product-category-tag">Food</div>
+                <div class="product-name">Egg Balloon</div>
+                <div class="product-price">$93.89</div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img src="./assets/images/Man standing in water image 2.4 (1).png" alt="Man" />
+                <div
+                  class="add-to-cart-overlay"
+                  data-name="Man"
+                  data-price="100.00"
+                  data-category="People"
+                >
+                  ADD TO CART
+                </div>
+              </div>
+              <div class="product-details">
+                <div class="product-category-tag">People</div>
+                <div class="product-name">Man</div>
+                <div class="product-price">$100.00</div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/images/Architecture image 2.5 (2).png"
+                  alt="Architecture"
+                />
+                <div
+                  class="add-to-cart-overlay"
+                  data-name="Architecture"
+                  data-price="101.00"
+                  data-category="Landmarks"
+                >
+                  ADD TO CART
+                </div>
+              </div>
+              <div class="product-details">
+                <div class="product-category-tag">Landmarks</div>
+                <div class="product-name">Architecture</div>
+                <div class="product-price">$101.00</div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/images/Architecture image 2.5 (3).png"
+                  alt="Architecture"
+                />
+                <div
+                  class="add-to-cart-overlay"
+                  data-name="Architecture"
+                  data-price="101.00"
+                  data-category="Landmarks"
+                >
+                  ADD TO CART
+                </div>
+              </div>
+              <div class="product-details">
+                <div class="product-category-tag">Landmarks</div>
+                <div class="product-name">Architecture</div>
+                <div class="product-price">$101.00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile Filter Overlay -->
+      <div class="mobile-filter-overlay" id="mobileFilterOverlay">
+        <div class="mobile-filter-header">
+          <div>
+            <div style="color: #999; font-size: 14px; margin-bottom: 4px">
+              Photography / Premium Photos
+            </div>
+            <h2>Filter</h2>
+          </div>
+          <button class="close-filter" id="closeFilter">×</button>
+        </div>
+
+        <div class="mobile-filter-content">
+          <div class="filter-section">
+            <h3 class="filter-title">Category</h3>
+            <ul class="filter-options">
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-people" />
+                <label for="mobile-people">People</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-premium" />
+                <label for="mobile-premium">Premium</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-pets" checked />
+                <label for="mobile-pets">Pets</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-food" checked />
+                <label for="mobile-food">Food</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-landmarks" checked />
+                <label for="mobile-landmarks">Landmarks</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-cities" />
+                <label for="mobile-cities">Cities</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-nature" />
+                <label for="mobile-nature">Nature</label>
+              </li>
+            </ul>
+          </div>
+
+          <div class="filter-section">
+            <h3 class="filter-title">Price range</h3>
+            <ul class="filter-options">
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-price1" />
+                <label for="mobile-price1">Lower than $20</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-price2" />
+                <label for="mobile-price2">$20 - $100</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-price3" />
+                <label for="mobile-price3">$100 - $200</label>
+              </li>
+              <li class="filter-option">
+                <input type="checkbox" id="mobile-price4" />
+                <label for="mobile-price4">More than $200</label>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mobile-filter-actions">
+          <button class="clear-filters-btn" id="clearFilters">CLEAR</button>
+          <button class="save-filters-btn" id="saveFilters">SAVE</button>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <footer class="pagination">
+        <a href="#" class="pagination-a active">‹</a>
+        <a href="#" class="pagination-a">1</a>
+        <a href="#" class="pagination-a">2</a>
+        <a href="#" class="pagination-a active">3</a>
+        <a href="#" class="pagination-a">4</a>
+        <a href="#" class="pagination-a active">›</a>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
